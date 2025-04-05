@@ -1,0 +1,13 @@
+model Task {
+    id Int @id @default(autoincrement())
+    user_id Int
+    category_id  Int
+    name String
+    slug String
+    image String?
+    status Boolean?
+    created_at DateTime?  @default(now())
+    updated_at DateTime?  @default(now())
+    user User @relation(fields: [user_id], references: [id])
+    category Category @relation(fields: [category_id], references: [id])
+}

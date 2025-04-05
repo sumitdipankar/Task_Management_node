@@ -1,0 +1,11 @@
+model Category {
+    id Int @id @default(autoincrement())
+    user_id Int
+    user    User @relation(fields: [user_id], references: [id])
+    name String
+    slug String
+    status Boolean?
+    created_at DateTime? @default(now())
+    updated_at DateTime? @default(now())
+    task    Task[]
+}

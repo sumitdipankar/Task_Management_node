@@ -1,0 +1,3305 @@
+[2025-04-01 12:22:23] INFO: POST /api/admin/auth/register
+[2025-04-01 12:22:23] ERROR: An error occured while registration: request.body is not a function
+[2025-04-01 12:22:23] ERROR: Unhandled Error: request.body is not a function
+[2025-04-01 13:00:17] INFO: POST /api/admin/auth/register
+[2025-04-01 13:00:17] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:00:17] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:00:19] INFO: POST /api/admin/auth/register
+[2025-04-01 13:00:19] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:00:19] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:00:57] INFO: POST /api/admin/auth/register
+[2025-04-01 13:00:57] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:00:57] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:17:49] INFO: POST /api/admin/auth/register
+[2025-04-01 13:17:49] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:17:49] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:18:14] INFO: POST /api/admin/auth/register
+[2025-04-01 13:18:14] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:18:14] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:18:32] INFO: POST /api/admin/auth/register
+[2025-04-01 13:18:32] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:18:32] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:18:34] INFO: POST /api/admin/auth/register
+[2025-04-01 13:18:34] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:18:34] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:18:52] INFO: POST /api/admin/auth/register
+[2025-04-01 13:18:52] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:18:52] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:19:21] INFO: POST /api/admin/auth/register
+[2025-04-01 13:19:21] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:26:00] INFO: POST /api/admin/auth/register
+[2025-04-01 13:26:00] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:26:00] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:33:03] INFO: POST /api/admin/auth/register
+[2025-04-01 13:42:25] INFO: POST /api/admin/auth/register
+[2025-04-01 13:42:25] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:42:25] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:42:44] INFO: POST /api/admin/auth/register
+[2025-04-01 13:42:44] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 13:42:44] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 14:44:35] INFO: POST /api/admin/auth/register
+[2025-04-01 14:44:35] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 14:44:36] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 14:47:41] INFO: POST /api/admin/auth/register
+[2025-04-01 14:47:41] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 14:47:41] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 17:43:43] INFO: POST /api/admin/auth/register
+[2025-04-01 17:43:43] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 17:43:43] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 17:46:17] INFO: POST /api/admin/auth/register
+[2025-04-01 17:46:17] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 17:46:17] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:40:37] INFO: POST /api/admin/auth/register
+[2025-04-01 23:40:37] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:40:37] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:42:56] INFO: POST /api/admin/auth/register
+[2025-04-01 23:42:56] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:42:56] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:42:58] INFO: POST /api/admin/auth/register
+[2025-04-01 23:42:58] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:42:58] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:43:41] INFO: POST /api/admin/auth/register
+[2025-04-01 23:43:41] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:43:41] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:45:49] INFO: POST /api/admin/auth/register
+[2025-04-01 23:45:49] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:45:49] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:45:52] INFO: POST /api/admin/auth/register
+[2025-04-01 23:45:52] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:45:52] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:46:33] INFO: POST /api/admin/auth/register
+[2025-04-01 23:46:33] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:46:33] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:46:35] INFO: POST /api/admin/auth/register
+[2025-04-01 23:46:35] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:46:35] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:08] INFO: POST /api/admin/auth/register
+[2025-04-01 23:48:08] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:08] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:11] INFO: POST /api/admin/auth/register
+[2025-04-01 23:48:11] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:11] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:12] INFO: POST /api/admin/auth/register
+[2025-04-01 23:48:12] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:12] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:24] INFO: POST /api/admin/auth/register
+[2025-04-01 23:48:24] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:24] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:26] INFO: POST /api/admin/auth/register
+[2025-04-01 23:48:26] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:48:26] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:49:46] INFO: POST /api/admin/auth/register
+[2025-04-01 23:49:46] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:49:46] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:49:48] INFO: POST /api/admin/auth/register
+[2025-04-01 23:49:48] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:49:48] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:50:26] INFO: POST /api/admin/auth/register
+[2025-04-01 23:50:26] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:50:26] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:50:41] INFO: POST /api/admin/auth/register
+[2025-04-01 23:50:41] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:50:41] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:17] INFO: POST /api/admin/auth/register
+[2025-04-01 23:52:17] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:17] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:18] INFO: POST /api/admin/auth/register
+[2025-04-01 23:52:18] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:18] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:19] INFO: POST /api/admin/auth/register
+[2025-04-01 23:52:19] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:19] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:20] INFO: POST /api/admin/auth/register
+[2025-04-01 23:52:20] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:20] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:57] INFO: POST /api/admin/auth/register
+[2025-04-01 23:52:57] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:57] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:58] INFO: POST /api/admin/auth/register
+[2025-04-01 23:52:58] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:52:58] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:53:07] INFO: POST /api/admin/auth/register
+[2025-04-01 23:53:07] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:53:07] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:59:33] INFO: POST /api/admin/auth/register
+[2025-04-01 23:59:33] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-01 23:59:33] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 00:02:36] INFO: POST /api/admin/auth/register
+[2025-04-02 00:02:36] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 00:02:36] ERROR: Unhandled Error: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 00:06:33] INFO: POST /api/admin/auth/register
+[2025-04-02 00:06:33] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 00:07:06] INFO: POST /api/admin/auth/register
+[2025-04-02 00:07:06] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 00:07:30] INFO: POST /api/admin/auth/register
+[2025-04-02 00:08:04] INFO: POST /api/admin/auth/register
+[2025-04-02 00:08:04] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 00:11:56] INFO: POST /api/admin/auth/register
+[2025-04-02 00:11:56] ERROR: An error occured while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 00:11:56] ERROR: An error occurred while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 00:14:18] INFO: POST /api/admin/auth/register
+[2025-04-02 00:14:18] ERROR: An error occurred while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 11:04:30] INFO: POST /api/admin/auth/register
+[2025-04-02 11:04:30] ERROR: An error occurred while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 11:17:02] INFO: POST /api/admin/auth/register
+[2025-04-02 11:17:02] ERROR: An error occurred while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 11:17:03] INFO: POST /api/admin/auth/register
+[2025-04-02 11:17:03] ERROR: An error occurred while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 11:17:32] INFO: POST /api/admin/auth/register
+[2025-04-02 11:17:32] ERROR: An error occurred while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 11:18:25] INFO: POST /api/admin/auth/register
+[2025-04-02 11:18:48] INFO: POST /api/admin/auth/register
+[2025-04-02 11:19:57] INFO: POST /api/admin/auth/register
+[2025-04-02 11:20:36] INFO: POST /api/admin/auth/register
+[2025-04-02 11:36:52] INFO: POST /api/admin/auth/register
+[2025-04-02 11:37:05] INFO: POST /api/admin/auth/register
+[2025-04-02 11:37:18] INFO: POST /api/admin/auth/register
+[2025-04-02 11:38:57] INFO: POST /api/admin/auth/register
+[2025-04-02 11:39:04] INFO: POST /api/admin/auth/register
+[2025-04-02 11:41:47] INFO: POST /api/admin/auth/register
+[2025-04-02 11:41:47] ERROR: An error occurred while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 11:41:58] INFO: POST /api/admin/auth/register
+[2025-04-02 11:48:04] INFO: POST /api/admin/auth/register
+[2025-04-02 11:49:31] INFO: POST /api/admin/auth/register
+[2025-04-02 12:09:56] INFO: POST /api/admin/auth/register
+[2025-04-02 12:24:00] INFO: POST /api/admin/auth/register
+[2025-04-02 12:24:58] INFO: POST /api/admin/auth/register
+[2025-04-02 12:31:39] INFO: POST /api/admin/auth/login
+[2025-04-02 12:31:39] ERROR: An error occured while login: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 12:32:20] INFO: POST /api/admin/auth/login
+[2025-04-02 12:32:50] INFO: POST /api/admin/auth/login
+[2025-04-02 12:33:46] INFO: POST /api/admin/auth/login
+[2025-04-02 12:41:50] INFO: POST /api/admin/auth/login
+[2025-04-02 12:45:01] INFO: POST /api/admin/auth/login
+[2025-04-02 12:47:22] INFO: POST /api/admin/auth/login
+[2025-04-02 12:47:35] INFO: POST /api/admin/auth/login
+[2025-04-02 12:49:40] INFO: POST /api/admin/auth/login
+[2025-04-02 12:56:23] INFO: POST /api/admin/auth/login
+[2025-04-02 12:57:27] INFO: POST /api/admin/auth/login
+[2025-04-02 13:00:31] INFO: POST /api/admin/auth/login
+[2025-04-02 13:01:25] INFO: POST /api/admin/auth/login
+[2025-04-02 13:01:43] INFO: POST /api/admin/auth/login
+[2025-04-02 13:01:56] INFO: POST /api/admin/auth/login
+[2025-04-02 13:04:40] INFO: POST /api/admin/auth/login
+[2025-04-02 13:05:07] INFO: POST /api/admin/auth/login
+[2025-04-02 13:22:32] INFO: POST /api/admin/auth/login
+[2025-04-02 13:22:39] INFO: POST /api/admin/auth/login
+[2025-04-02 13:30:51] INFO: POST /api/admin/auth/login
+[2025-04-02 13:32:59] INFO: POST /api/admin/auth/login
+[2025-04-02 16:29:46] INFO: POST /api/admin/user-list
+[2025-04-02 16:29:53] INFO: GET /api/admin/user-list
+[2025-04-02 16:31:06] INFO: GET /api/admin/user-list
+[2025-04-02 17:40:02] INFO: GET /api/admin/user-list
+[2025-04-02 17:40:24] INFO: POST /api/admin/auth/login
+[2025-04-02 17:40:41] INFO: GET /api/admin/user-list
+[2025-04-02 17:40:43] INFO: GET /api/admin/user-list
+[2025-04-02 17:40:44] INFO: GET /api/admin/user-list
+[2025-04-02 17:40:45] INFO: GET /api/admin/user-list
+[2025-04-02 17:40:46] INFO: GET /api/admin/user-list
+[2025-04-02 17:41:42] INFO: GET /api/admin/user-list
+[2025-04-02 17:42:43] INFO: GET /api/admin/user-list
+[2025-04-02 17:43:04] INFO: GET /api/admin/user-list
+[2025-04-02 17:44:06] INFO: GET /api/admin/user-list
+[2025-04-02 17:44:18] INFO: GET /api/admin/user-list
+[2025-04-02 17:44:30] INFO: GET /api/admin/user-list
+[2025-04-02 17:45:00] INFO: GET /api/admin/user-list
+[2025-04-02 17:46:12] INFO: GET /api/admin/user-list
+[2025-04-02 17:46:38] INFO: GET /api/admin/user-list
+[2025-04-02 17:47:14] INFO: GET /api/admin/user-list
+[2025-04-02 17:47:33] INFO: GET /api/admin/user-list
+[2025-04-02 17:47:44] INFO: GET /api/admin/user-list
+[2025-04-02 17:48:18] INFO: GET /api/admin/user-list
+[2025-04-02 17:49:16] INFO: GET /api/admin/user-list
+[2025-04-02 17:52:28] INFO: GET /api/admin/user-list
+[2025-04-02 18:25:04] INFO: GET /api/admin/user-list
+[2025-04-02 20:55:41] INFO: GET /api/admin/user-list
+[2025-04-02 20:55:47] INFO: GET /api/admin/user
+[2025-04-02 20:55:57] INFO: POST /api/admin/auth/login
+[2025-04-02 20:56:13] INFO: GET /api/admin/user
+[2025-04-02 20:56:29] INFO: GET /api/admin/user
+[2025-04-02 20:56:37] INFO: GET /api/admin/user/1
+[2025-04-02 20:56:58] INFO: GET /api/admin/user/1
+[2025-04-02 20:56:58] ERROR: An error occurred while registration: 
+Invalid `database_1.default.user.findUnique()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\user\UserController.js:36:63
+
+  33 static async show(request, response, next) {
+  34     try {
+  35         const id = request.params.id;
+→ 36         const userDetails = await database_1.default.user.findUnique({
+               where: {
+                 id: "1"
+                     ~~~
+               }
+             })
+
+Argument `id`: Invalid value provided. Expected Int, provided String.
+[2025-04-02 20:57:22] INFO: GET /api/admin/user/1
+[2025-04-02 20:57:22] ERROR: An error occurred while registration: 
+Invalid `database_1.default.user.findFirst()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\user\UserController.js:36:63
+
+  33 static async show(request, response, next) {
+  34     try {
+  35         const id = request.params.id;
+→ 36         const userDetails = await database_1.default.user.findFirst({
+               where: {
+                 id: "1"
+                     ~~~
+               }
+             })
+
+Argument `id`: Invalid value provided. Expected IntFilter or Int, provided String.
+[2025-04-02 20:57:46] INFO: GET /api/admin/user/1
+[2025-04-02 20:58:10] INFO: GET /api/admin/user/1
+[2025-04-02 20:59:44] INFO: GET /api/admin/user/1
+[2025-04-02 21:00:32] INFO: GET /api/admin/user/3
+[2025-04-02 21:00:39] INFO: GET /api/admin/user/4
+[2025-04-02 21:01:05] INFO: GET /api/admin/user/1
+[2025-04-02 21:03:35] INFO: GET /api/admin/user/1
+[2025-04-02 21:04:22] INFO: GET /api/admin/user/1
+[2025-04-02 21:04:54] INFO: GET /api/admin/user/1
+[2025-04-02 21:05:19] INFO: GET /api/admin/user
+[2025-04-02 21:53:48] INFO: GET /api/admin/user/3
+[2025-04-02 21:54:05] INFO: PUT /api/admin/user/3
+[2025-04-02 21:54:28] INFO: PUT /api/admin/user/3
+[2025-04-02 21:54:42] INFO: PUT /api/admin/user/3
+[2025-04-02 22:06:07] INFO: PUT /api/admin/user/3
+[2025-04-02 22:06:25] INFO: POST /api/admin/auth/login
+[2025-04-02 22:06:37] INFO: PUT /api/admin/user/3
+[2025-04-02 22:06:37] ERROR: An error occurred while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 22:07:35] INFO: PUT /api/admin/user/3
+[2025-04-02 22:11:21] INFO: GET /api/admin/user/1
+[2025-04-02 22:11:35] INFO: GET /api/admin/user/1
+[2025-04-02 22:11:41] INFO: GET /api/admin/user/3
+[2025-04-02 22:11:51] INFO: PUT /api/admin/user/3
+[2025-04-02 22:12:10] INFO: PUT /api/admin/user/3
+[2025-04-02 22:13:00] INFO: PUT /api/admin/user/3
+[2025-04-02 22:13:33] INFO: PUT /api/admin/user/3
+[2025-04-02 22:13:39] INFO: GET /api/admin/user/3
+[2025-04-02 22:20:29] INFO: GET /api/admin/user/4
+[2025-04-02 22:22:28] INFO: GET /api/admin/user/4
+[2025-04-02 22:23:16] INFO: GET /api/admin/user
+[2025-04-02 22:23:36] INFO: GET /api/admin/user
+[2025-04-02 22:24:40] INFO: GET /api/admin/user/5
+[2025-04-02 22:25:17] INFO: GET /api/admin/user/5
+[2025-04-02 22:25:36] INFO: DELETE /api/admin/user/5
+[2025-04-02 22:25:36] ERROR: An error occurred while registration: [
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "email"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "password"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-02 22:25:59] INFO: DELETE /api/admin/user/5
+[2025-04-02 22:26:12] INFO: DELETE /api/admin/user/5
+[2025-04-02 22:26:22] INFO: DELETE /api/admin/user/5
+[2025-04-02 22:26:34] INFO: DELETE /api/admin/user/5
+[2025-04-02 22:28:52] INFO: DELETE /api/admin/user/5
+[2025-04-02 22:29:20] INFO: DELETE /api/admin/user/4
+[2025-04-02 22:29:35] INFO: DELETE /api/admin/user/4
+[2025-04-02 22:39:51] INFO: GET /api/admin/change-status/4
+[2025-04-02 22:40:19] INFO: GET /api/admin/change-status/4
+[2025-04-02 22:40:26] INFO: GET /api/admin/change-status/3
+[2025-04-02 22:46:32] INFO: GET /api/admin/change-status/3
+[2025-04-02 22:47:00] INFO: GET /api/admin/change-status/2
+[2025-04-02 22:47:00] ERROR: An error occurred while registration: 
+Invalid `database_1.default.user.findFirst()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\user\UserController.js:91:56
+
+  88 try {
+  89     const id = request.params.id;
+  90     var status = null;
+→ 91     const user = await database_1.default.user.findFirst({
+           where: {
+             id: "2"
+                 ~~~
+           }
+         })
+
+Argument `id`: Invalid value provided. Expected IntFilter or Int, provided String.
+[2025-04-02 22:47:40] INFO: GET /api/admin/change-status/2
+[2025-04-02 22:47:40] ERROR: An error occurred while registration: 
+Invalid `database_1.default.user.findFirst()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\user\UserController.js:91:56
+
+  88 try {
+  89     const id = request.params.id;
+  90     var status = null;
+→ 91     const user = await database_1.default.user.findFirst({
+           where: {
+             id: "2"
+                 ~~~
+           }
+         })
+
+Argument `id`: Invalid value provided. Expected IntFilter or Int, provided String.
+[2025-04-02 22:48:05] INFO: GET /api/admin/change-status/2
+[2025-04-02 22:48:51] INFO: GET /api/admin/change-status/2
+[2025-04-02 22:48:58] INFO: GET /api/admin/change-status/2
+[2025-04-02 22:48:59] ERROR: An error occurred while registration: 
+Invalid `database_1.default.user.update()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\user\UserController.js:103:64
+
+  100 else {
+  101     status = true;
+  102 }
+→ 103 const chagedStatus = await database_1.default.user.update({
+        where: {
+          id: 2
+        },
+        data: false
+              ~~~~~
+      })
+
+Argument `data`: Invalid value provided. Expected UserUpdateInput or UserUncheckedUpdateInput, provided Boolean.
+[2025-04-02 22:49:13] INFO: GET /api/admin/change-status/2
+[2025-04-02 22:49:27] INFO: GET /api/admin/change-status/2
+[2025-04-02 22:49:45] INFO: GET /api/admin/change-status/2
+[2025-04-02 22:50:08] INFO: GET /api/admin/change-status/2
+[2025-04-02 22:50:08] ERROR: An error occurred while registration: 
+Invalid `database_1.default.user.update()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\user\UserController.js:104:64
+
+  101     status = true;
+  102 }
+  103 // return response.json(status)
+→ 104 const chagedStatus = await database_1.default.user.update({
+        where: {
+          id: 2
+        },
+        data: false
+              ~~~~~
+      })
+
+Argument `data`: Invalid value provided. Expected UserUpdateInput or UserUncheckedUpdateInput, provided Boolean.
+[2025-04-03 11:48:29] INFO: POST /api/admin/auth/login
+[2025-04-03 11:48:47] INFO: DELETE /api/admin/user/4
+[2025-04-03 11:49:11] INFO: GET /api/admin/change-status/2
+[2025-04-03 11:49:24] INFO: GET /api/admin/user/change-status/2
+[2025-04-03 11:49:24] ERROR: An error occurred while changing user status: 
+Invalid `database_1.default.user.update()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\user\UserController.js:104:64
+
+  101     status = true;
+  102 }
+  103 // return response.json(status)
+→ 104 const chagedStatus = await database_1.default.user.update({
+        where: {
+          id: 2
+        },
+        data: false
+              ~~~~~
+      })
+
+Argument `data`: Invalid value provided. Expected UserUpdateInput or UserUncheckedUpdateInput, provided Boolean.
+[2025-04-03 11:50:06] INFO: GET /api/admin/user/change-status/2
+[2025-04-03 11:50:06] ERROR: An error occurred while changing user status: chagedStatus is not defined
+[2025-04-03 11:53:37] INFO: GET /api/admin/user/change-status/2
+[2025-04-03 11:56:26] INFO: GET /api/admin/user/change-status/2
+[2025-04-03 11:56:26] ERROR: An error occurred while changing user status: 
+Invalid `database_1.default.user.update()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\user\UserController.js:103:64
+
+  100 else {
+  101     status = true;
+  102 }
+→ 103 const chagedStatus = await database_1.default.user.update({
+        where: {
+          id: 2
+        },
+        data: false
+              ~~~~~
+      })
+
+Argument `data`: Invalid value provided. Expected UserUpdateInput or UserUncheckedUpdateInput, provided Boolean.
+[2025-04-03 11:56:44] INFO: GET /api/admin/user/change-status/2
+[2025-04-03 11:57:08] INFO: GET /api/admin/user/change-status/2
+[2025-04-03 11:58:27] INFO: GET /api/admin/user/change-status/2
+[2025-04-03 11:58:27] ERROR: An error occurred while changing user status: 
+Invalid `database_1.default.user.update()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\user\UserController.js:104:64
+
+  101     status = true;
+  102 }
+  103 // return response.json(status)
+→ 104 const chagedStatus = await database_1.default.user.update({
+        where: {
+          id: 2
+        },
+        data: false
+              ~~~~~
+      })
+
+Argument `data`: Invalid value provided. Expected UserUpdateInput or UserUncheckedUpdateInput, provided Boolean.
+[2025-04-03 12:00:15] INFO: GET /api/admin/user/change-status/2
+[2025-04-03 12:01:24] INFO: GET /api/admin/category
+[2025-04-03 12:06:25] INFO: GET /api/admin/category
+[2025-04-03 12:07:46] INFO: GET /api/admin/category
+[2025-04-03 12:08:03] INFO: POST /api/admin/category
+[2025-04-03 12:08:35] INFO: POST /api/admin/category
+[2025-04-03 12:29:10] INFO: POST /api/admin/category
+[2025-04-03 12:30:58] INFO: POST /api/admin/category
+[2025-04-03 12:30:58] ERROR: An error occurred while changing user status: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "user_id"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "slug"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-03 12:31:29] INFO: POST /api/admin/category
+[2025-04-03 12:31:29] ERROR: An error occurred while changing user status: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "user_id"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "slug"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-03 12:32:28] INFO: POST /api/admin/category
+[2025-04-03 12:32:28] ERROR: An error occurred while changing user status: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "string",
+    "path": [
+      "user_id"
+    ],
+    "message": "Expected number, received string"
+  }
+]
+[2025-04-03 12:32:40] INFO: POST /api/admin/category
+[2025-04-03 12:39:54] INFO: POST /api/admin/category
+[2025-04-03 12:39:57] INFO: POST /api/admin/category
+[2025-04-03 12:39:58] INFO: POST /api/admin/category
+[2025-04-03 12:40:16] INFO: POST /api/admin/category
+[2025-04-03 23:03:28] INFO: POST /api/admin/auth/login
+[2025-04-03 23:03:56] INFO: POST /api/admin/category
+[2025-04-03 23:15:05] INFO: POST /api/admin/category
+[2025-04-03 23:15:05] ERROR: An error occurred while changing user status: User ID does not exist
+[2025-04-03 23:24:01] INFO: POST /api/admin/category
+[2025-04-03 23:24:02] ERROR: An error occurred while changing user status: User ID does not exist
+[2025-04-03 23:24:11] INFO: POST /api/admin/category
+[2025-04-03 23:25:00] INFO: POST /api/admin/category
+[2025-04-03 23:27:55] INFO: GET /api/admin/category
+[2025-04-03 23:28:15] INFO: GET /api/admin/category
+[2025-04-03 23:28:27] INFO: GET /api/admin/category
+[2025-04-03 23:33:15] INFO: GET /api/admin/category
+[2025-04-03 23:34:07] INFO: GET /api/admin/category/1
+[2025-04-03 23:34:53] INFO: GET /api/admin/category/1
+[2025-04-03 23:47:01] INFO: GET /api/admin/category/1
+[2025-04-03 23:47:11] INFO: GET /api/admin/category/2
+[2025-04-03 23:58:44] INFO: GET /api/admin/category/2
+[2025-04-03 23:59:05] INFO: PUT /api/admin/category/2
+[2025-04-03 23:59:05] ERROR: An error occurred while updating category: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "user_id"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "slug"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-04 00:01:57] INFO: PUT /api/admin/category/2
+[2025-04-04 00:02:17] INFO: PUT /api/admin/category/2
+[2025-04-04 00:02:17] ERROR: An error occurred while updating category: [
+  {
+    "code": "invalid_type",
+    "expected": "number",
+    "received": "undefined",
+    "path": [
+      "user_id"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "name"
+    ],
+    "message": "Required"
+  },
+  {
+    "code": "invalid_type",
+    "expected": "string",
+    "received": "undefined",
+    "path": [
+      "slug"
+    ],
+    "message": "Required"
+  }
+]
+[2025-04-04 00:03:36] INFO: PUT /api/admin/category/2
+[2025-04-04 00:03:41] INFO: POST /api/admin/auth/login
+[2025-04-04 00:03:55] INFO: PUT /api/admin/category/2
+[2025-04-04 00:03:55] ERROR: An error occurred while updating category: 
+Invalid `database_1.default.category.update()` invocation in
+C:\Lerning\Express\TaskManagement\dist\controllers\admin\category\CategoryController.js:70:47
+
+  67 if (!category) {
+  68     return (0, errorHandler_1.sendError)(response, "Category not found", 404);
+  69 }
+→ 70 await database_1.default.category.update(
+Foreign key constraint violated: `Category_user_id_fkey (index)`
+[2025-04-04 00:04:35] INFO: PUT /api/admin/category/2
+[2025-04-04 00:05:32] INFO: PUT /api/admin/category/2
+[2025-04-04 00:05:33] ERROR: An error occurred while updating category: User ID does not exist
+[2025-04-04 00:05:43] INFO: PUT /api/admin/category/2
+[2025-04-04 00:05:57] INFO: PUT /api/admin/category/2
+[2025-04-06 00:33:03] INFO: POST /api/admin/auth/login
+[2025-04-06 00:33:19] INFO: POST /api/admin/auth/login
+[2025-04-06 00:35:20] INFO: POST /api/admin/task
+[2025-04-06 00:35:46] INFO: POST /api/admin/auth/login
+[2025-04-06 00:36:22] INFO: POST /api/admin/auth/login
+[2025-04-06 00:36:34] INFO: POST /api/admin/task
+[2025-04-06 00:36:36] INFO: POST /api/admin/task
+[2025-04-06 00:36:51] INFO: GET /api/admin/task
+[2025-04-06 00:37:46] INFO: GET /api/admin/task

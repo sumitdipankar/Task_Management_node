@@ -1,0 +1,6 @@
+[2025-03-31 21:16:23] ERROR: An error occured while registration: request.body is not a function
+[2025-03-31 21:19:11] ERROR: An error occured while registration: request.body is not a function
+[2025-04-01 12:17:55] ERROR: An error occured while registration: request.body is not a function
+[2025-04-01 12:17:55] ERROR: POST /api/admin/auth/register - request.body is not a function
+[2025-04-01 12:19:45] ERROR: An error occured while registration: request.body is not a function
+[2025-04-01 12:19:45] ERROR: Unhandled Error: request.body is not a function
