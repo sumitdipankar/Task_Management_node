@@ -18,7 +18,7 @@ app.use((req, res, next) => {
 // end
 
 app.get("/", (request:Request, response:Response) =>{
-    response.send("It's working very well!!!");
+    response.send("It's working");
 });
 
 // Global error handler
